@@ -47,7 +47,8 @@ $hasil = mysqli_query($koneksi, $sql);
             <td><?php echo htmlspecialchars($row['alamat']); ?></td>
             <td>
                 <a href="detail.php?id=<?php echo (int) $row["id"]; ?>">Detail</a>
-                <form class="inline" action="hapus.php" method="post"
+                <a class="aksi-link" href="edit_anggota.php?id=<?php echo (int) $row["id"]; ?>">Edit</a>
+                <form class="inline" action="hapus_anggota.php" method="post"
                       onsubmit="return confirm('Yakin ingin menghapus data ini?');">
                     <input type="hidden" name="id" value="<?php echo (int) $row["id"]; ?>">
                     <button type="submit">Hapus</button>
